@@ -141,6 +141,7 @@ details.chg{border:1px solid var(--bd);border-radius:14px;padding:10px 14px;marg
 /* v0.65 realistic anatomy */
 .dgm:not(.real) .hl path,.dgm:not(.real) .hl ellipse,.dgm:not(.real) .hl circle,.dgm:not(.real) .hl rect{}
 .dgm.real{max-width:780px}.dgm.real text{font:600 13px sans-serif;fill:#dbe7f7;stroke:none}
+.dgm.real text.gi-label{font-family:system-ui,sans-serif;font-size:28px;fill:#e8eef7;stroke:#0a1120;stroke-width:2.4;paint-order:stroke}
 .dgm.real g.hl{filter:drop-shadow(0 0 5px #facc15) brightness(1.2) saturate(1.5)}.dgm.real g.hl .ol{stroke:#facc15!important}
 .dgm.real g.pt:hover{filter:brightness(1.25) drop-shadow(0 0 4px #fff)}
 .dgt{display:flex;gap:6px;margin:0 0 8px;flex-wrap:wrap}.dgt button{padding:6px 12px;border-radius:99px}.dgt button.on{border-color:var(--ac);color:var(--ac)}

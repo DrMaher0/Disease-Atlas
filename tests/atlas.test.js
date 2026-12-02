@@ -249,11 +249,20 @@
     });
     check('heart interior keeps its four-chamber parts', () => ['ra', 'la', 'rv', 'lv', 'septum', 'tv', 'mv', 'av', 'pv']
       .every(k => DG.heartx.p[k]) && /Interventricular septum/.test(dgSvg('heartx', [])));
-    check('gastrointestinal plate has organ-level parts and the owner labels', () => {
+    check('gastrointestinal plate keeps the owner layout, labels and interactive parts', () => {
       const svg = dgSvg('gi', []), keys = new Set([...svg.matchAll(/class='pt' data-k='([^']+)'/g)].map(m => m[1]));
-      return Object.keys(DG.gi.p).length === 14 && keys.size === 14
-        && ['esophagus', 'liver', 'stomach', 'pancreas', 'sintestine', 'asc', 'trans', 'desc', 'sig', 'appendix', 'rectum'].every(k => DG.gi.p[k] && DGD['gi.' + k])
-        && /Oesophagus/.test(svg) && /Rectum and anal canal/.test(svg) && /Transverse colon/.test(svg);
+      return Object.keys(DG.gi.p).length === 17 && keys.size === 17
+        && DG.gi.vb === '-6 0 1229 2031'
+        && !/transform='translate\((-165,0|-200,0|160,24|-100,0|-600,0|-450,-70|60,0|-450,0)\)'/.test(svg)
+        && (svg.match(/class='label dg-label'/g) || []).length === 20
+        && !/class='label pt dg-label'/.test(svg)
+        && Object.keys(DG.gi.p).every(k => DG.gi.p[k] && DGD['gi.' + k]
+          && dgSvg('gi', [k]).includes("class='pt hl' data-k='" + k + "'"))
+        && /class='pt' data-k='bileduct' data-t='Common bile duct'/.test(svg)
+        && /class='pt' data-k='gallbladder' data-t='Gallbladder'/.test(svg)
+        && /Bile ducts<\/text>/.test(svg)
+        && /font-size="28px" class="gi-label"/.test(svg)
+        && /Esophagus/.test(svg) && /Rectum/.test(svg) && /Anus/.test(svg) && /Transverse colon/.test(svg);
     });
     check('female pelvis is the single labelled plate and has live mappings', () => Object.keys(DG.pelvis2.p).length === 8
       && ['cervix', 'vagina', 'ovaryL', 'ovaryR', 'tubeL', 'tubeR', 'myometrium', 'endometrium'].every(k => DG.pelvis2.p[k])

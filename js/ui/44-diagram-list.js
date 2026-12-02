@@ -41,11 +41,14 @@ function dgViewLocal(k) {
   setTimeout(() => URL.revokeObjectURL(u), 60000);
 }
 
+const DG_SHORT={heart:'Heart',heartx:'Heart — inside',lungs:'Lungs',brain:'Brain — side view',brainx:'Brain — midline',gi:'Gastrointestinal tract',eye:'Eye',skin:'Skin',ear:'Ear',neck:'Head and neck',necka:'Neck',throat:'Throat',spine:'Spine',male:'Male urinary and reproductive organs',hip:'Right hip joint',kidney2:'Kidney',breast2:'Breast',pelvis2:'Female pelvis'};
+const dgTitle=(k,g)=>DG_SHORT[k]||g.t.split(/[:(]/)[0].trim();
+
 function dgListPage() {
   const used = k => Object.keys(DGM).filter(id => DGM[id] && DGM[id][0] === k).length;
   return `<div class="sec"><h2>${I('body')} All anatomical diagrams</h2>
     <p class="note">${Object.keys(DG).length} diagram sets. Tap one to open it.</p>
-    <div class="dgl">${Object.entries(DG).map(([k, g]) => `<figure class="dglc" data-g="org/${encodeURIComponent(k)}" tabindex="0" role="button" aria-label="${g.t}"><div class="dgls">${dgSvg(k, [])}</div><figcaption><b>${g.t}</b><small>${k} · used by ${used(k)} disease${used(k) == 1 ? '' : 's'}</small><span class="dglb"><button data-g="org/${encodeURIComponent(k)}">${I('eye')} View locally</button><button onclick="event.stopPropagation();dgDownload('${k}')" aria-label="Download ${g.t} as SVG">${I('doc')} SVG</button></span></figcaption></figure>`).join('')}</div></div>`;
+    <div class="dgl">${Object.entries(DG).map(([k, g]) => {const t=dgTitle(k,g);return `<figure class="dglc" data-g="org/${encodeURIComponent(k)}" tabindex="0" role="button" aria-label="${t}" title="${g.t}"><div class="dgls">${dgSvg(k, [])}</div><figcaption><b>${t}</b><small>${k} · used by ${used(k)} disease${used(k) == 1 ? '' : 's'}</small><span class="dglb"><button data-g="org/${encodeURIComponent(k)}">${I('eye')} View locally</button><button onclick="event.stopPropagation();dgDownload('${k}')" aria-label="Download ${t} as SVG">${I('doc')} SVG</button></span></figcaption></figure>`}).join('')}</div></div>`;
 }
 
 function dgOrganPage(k) {
