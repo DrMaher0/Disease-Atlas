@@ -286,15 +286,22 @@
         && /<text\s+class="ear-label"/.test(svg) && /Semicircular canals<\/text>/.test(svg)
         && keys.filter(k => k[0] !== '*').every(k => dgSvg('ear', [k]).includes("class='pt hl' data-k='" + k + "'"));
     });
-    check('male sagittal plate is labelled and keeps its interactive parts', () => {
+    check('male plate is the original legacy diagram for now', () => {
       const keys = ['scrotum', 'bladder', 'seminalvesicle', 'prostate', 'vas', 'cord', 'testis', 'epididymis', 'urethra', 'penis', '*mass', '*hydrocele', '*varico'];
-      const svg = dgSvg('male', []);
       return Object.keys(DG.male.p).length === 13
-        && keys.every(k => DG.male.p[k] && DGD['male.' + k])
-        && DG.male.vb === '0 0 920 620'
-        && /class='pt' data-k='prostate' data-t='Prostate'/.test(svg)
-        && /<text\s+class="male-label"/.test(svg) && /Vas deferens<\/text>/.test(svg)
-        && keys.filter(k => k[0] !== '*').every(k => dgSvg('male', [k]).includes("class='pt hl' data-k='" + k + "'"));
+        && keys.every(k => DG.male.p[k])
+        && DG.male.vb === '30 0 180 262'
+        && !document.querySelector('script[src="js/data/art/male.js"]');
+    });
+    check('spine plate is labelled and keeps its interactive parts', () => {
+      const keys = ['cervical', 'thoracic', 'lumbar', 'sacrum', 'discs', 'cord', 'cauda', 'roots', '*herniation', '*stenosis', '*fracture'];
+      const svg = dgSvg('spine', []);
+      return Object.keys(DG.spine.p).length === 11
+        && keys.every(k => DG.spine.p[k] && DGD['spine.' + k])
+        && DG.spine.vb === '0 0 700 900'
+        && /class='pt' data-k='cervical' data-t='Cervical spine'/.test(svg)
+        && /<text\s+class="spine-label"/.test(svg) && /Cauda equina<\/text>/.test(svg)
+        && keys.filter(k => k[0] !== '*').every(k => dgSvg('spine', [k]).includes("class='pt hl' data-k='" + k + "'"));
     });
     check('female pelvis is the single labelled plate and has live mappings', () => Object.keys(DG.pelvis2.p).length === 8
       && ['cervix', 'vagina', 'ovaryL', 'ovaryR', 'tubeL', 'tubeR', 'myometrium', 'endometrium'].every(k => DG.pelvis2.p[k])
