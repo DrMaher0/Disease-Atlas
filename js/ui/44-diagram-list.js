@@ -18,7 +18,7 @@ function dgBlob(k) {
 }
 
 function dgDownload(k) {
-  if (!DG[k]) return;
+  if (!isEditor() || !DG[k]) return;
   const a = document.createElement('a');
   a.href = URL.createObjectURL(dgBlob(k));
   a.download = k.replace(/[^a-z0-9_-]+/gi, '-') + '.svg';
@@ -29,7 +29,7 @@ function dgDownload(k) {
 }
 
 function dgViewLocal(k) {
-  if (!DG[k]) return;
+  if (!isEditor() || !DG[k]) return;
   const u = URL.createObjectURL(dgBlob(k));
   const a = document.createElement('a');
   a.href = u;
@@ -48,7 +48,7 @@ function dgListPage() {
   const used = k => Object.keys(DGM).filter(id => DGM[id] && DGM[id][0] === k).length;
   return `<div class="sec"><h2>${I('body')} All anatomical diagrams</h2>
     <p class="note">${Object.keys(DG).length} diagram sets. Tap one to open it.</p>
-    <div class="dgl">${Object.entries(DG).map(([k, g]) => {const t=dgTitle(k,g);return `<figure class="dglc" data-g="org/${encodeURIComponent(k)}" tabindex="0" role="button" aria-label="${t}" title="${g.t}"><div class="dgls">${dgSvg(k, [])}</div><figcaption><b>${t}</b><small>${k} · used by ${used(k)} disease${used(k) == 1 ? '' : 's'}</small><span class="dglb"><button data-g="org/${encodeURIComponent(k)}">${I('eye')} View locally</button><button onclick="event.stopPropagation();dgDownload('${k}')" aria-label="Download ${t} as SVG">${I('doc')} SVG</button></span></figcaption></figure>`}).join('')}</div></div>`;
+    <div class="dgl">${Object.entries(DG).map(([k, g]) => {const t=dgTitle(k,g);return `<figure class="dglc" data-g="org/${encodeURIComponent(k)}" tabindex="0" role="button" aria-label="${t}" title="${g.t}"><div class="dgls">${dgSvg(k, [])}</div><figcaption><b>${t}</b><small>${k} · used by ${used(k)} disease${used(k) == 1 ? '' : 's'}</small>${isEditor() ? `<span class="dglb"><button data-g="org/${encodeURIComponent(k)}">${I('eye')} View locally</button><button onclick="event.stopPropagation();dgDownload('${k}')" aria-label="Download ${t} as SVG">${I('doc')} SVG</button></span>` : ''}</figcaption></figure>`}).join('')}</div></div>`;
 }
 
 function dgOrganPage(k) {
@@ -57,7 +57,7 @@ function dgOrganPage(k) {
   const l = D.filter(d => DGM[d.id] && DGM[d.id][0] === k).sort((a, b) => a.n.localeCompare(b.n));
   return `<div class="page"><button data-g="diagrams">&larr; All diagrams</button>
     <div class="sec"><h2>${I('body')} ${g.t}</h2><div class="dgls dgor">${dgSvg(k, [])}</div>
-    <div class="dgbtns"><button onclick="dgViewLocal('${k}')">${I('eye')} View locally</button><button onclick="dgDownload('${k}')">${I('doc')} Download SVG</button></div>
+    ${isEditor() ? `<div class="dgbtns"><button onclick="dgViewLocal('${k}')">${I('eye')} View locally</button><button onclick="dgDownload('${k}')">${I('doc')} Download SVG</button></div>` : ''}
     <p class="note">${l.length} disease${l.length == 1 ? '' : 's'} use this diagram.</p></div>
     ${l.length ? `<div class="sq">${sqs(l)}</div>` : ''}</div>`;
 }

@@ -218,6 +218,18 @@
     });
     check('retired grouped views are no longer reachable', () => !/data-d='(?:pelvis|pelvisx|knee|uro|breast|kidney)'/.test(dgS(get('gdm'))));
     check('disease with no mapping renders no diagram section', () => dgS(get('ida')) === '');
+    check('download SVG and view locally controls are editor-only', () => {
+      const original = isEditor;
+      try {
+        isEditor = () => false;
+        const off = dgListPage() + dgOrganPage('ear');
+        if (/View locally|Download SVG|aria-label="Download/.test(off)) return false;
+        if (!/!isEditor\(\)/.test(dgDownload.toString() + dgViewLocal.toString())) return false;
+        isEditor = () => true;
+        const on = dgListPage() + dgOrganPage('ear');
+        return /View locally/.test(on) && /Download SVG/.test(on) && /aria-label="Download/.test(on);
+      } finally { isEditor = original; }
+    });
     check('diagram coverage is 1,910 of 2,494 live pages', () => {
       const live = D.filter(d => !d.stub && !d.del);
       return live.length === 2494 && live.filter(d => dgS(d).length > 0).length === 1910;
@@ -263,6 +275,16 @@
         && /Bile ducts<\/text>/.test(svg)
         && /font-size="28px" class="gi-label"/.test(svg)
         && /Esophagus/.test(svg) && /Rectum/.test(svg) && /Anus/.test(svg) && /Transverse colon/.test(svg);
+    });
+    check('ear cross-section is labelled and keeps its interactive parts', () => {
+      const keys = ['mastoid', 'pinna', 'canal', 'tm', 'middleear', 'ossicles', 'etube', 'vestibule', 'canals', 'cochlea', 'nerve', '*effusion', '*perf', '*chole', '*wax', '*tumour'];
+      const svg = dgSvg('ear', []);
+      return Object.keys(DG.ear.p).length === 16
+        && keys.every(k => DG.ear.p[k] && DGD['ear.' + k])
+        && DG.ear.vb === '-10 -20 920 600'
+        && /class='pt' data-k='cochlea' data-t='Cochlea'/.test(svg)
+        && /<text\s+class="ear-label"/.test(svg) && /Semicircular canals<\/text>/.test(svg)
+        && keys.filter(k => k[0] !== '*').every(k => dgSvg('ear', [k]).includes("class='pt hl' data-k='" + k + "'"));
     });
     check('female pelvis is the single labelled plate and has live mappings', () => Object.keys(DG.pelvis2.p).length === 8
       && ['cervix', 'vagina', 'ovaryL', 'ovaryR', 'tubeL', 'tubeR', 'myometrium', 'endometrium'].every(k => DG.pelvis2.p[k])
