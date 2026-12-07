@@ -12,6 +12,7 @@ function loadDiagrams() {
   if (diagramsLoading || (typeof DG !== 'undefined' && DG.brainx)) return;
   diagramsLoading = true;
   const finish = () => {
+    if (typeof ART2 !== 'undefined' && ART2.skin) DG.skin = ART2.skin;
     if (/^#(?:d\/|diagrams$|org\/)/.test(location.hash)) {
       const y = window.scrollY;
       route();

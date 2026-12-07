@@ -286,12 +286,15 @@
         && /<text\s+class="ear-label"/.test(svg) && /Semicircular canals<\/text>/.test(svg)
         && keys.filter(k => k[0] !== '*').every(k => dgSvg('ear', [k]).includes("class='pt hl' data-k='" + k + "'"));
     });
-    check('male plate is the original legacy diagram for now', () => {
+    check('male plate is the owner-fixed labelled drawing', () => {
       const keys = ['scrotum', 'bladder', 'seminalvesicle', 'prostate', 'vas', 'cord', 'testis', 'epididymis', 'urethra', 'penis', '*mass', '*hydrocele', '*varico'];
+      const svg = dgSvg('male', []);
       return Object.keys(DG.male.p).length === 13
-        && keys.every(k => DG.male.p[k])
-        && DG.male.vb === '30 0 180 262'
-        && !document.querySelector('script[src="js/data/art/male.js"]');
+        && keys.every(k => DG.male.p[k] && DGD['male.' + k])
+        && DG.male.vb === '0 0 944.88191 793.70079'
+        && /<text\s+class="male-label"/.test(svg)
+        && typeof ART2 !== 'undefined' && ART2.male === DG.male
+        && keys.filter(k => k[0] !== '*').every(k => dgSvg('male', [k]).includes("class='pt hl' data-k='" + k + "'"));
     });
     check('spine plate is labelled and keeps its interactive parts', () => {
       const keys = ['cervical', 'thoracic', 'lumbar', 'sacrum', 'discs', 'cord', 'cauda', 'roots', '*herniation', '*stenosis', '*fracture'];
@@ -302,6 +305,29 @@
         && /class='pt' data-k='cervical' data-t='Cervical spine'/.test(svg)
         && /<text\s+class="spine-label"/.test(svg) && /Cauda equina<\/text>/.test(svg)
         && keys.filter(k => k[0] !== '*').every(k => dgSvg('spine', [k]).includes("class='pt hl' data-k='" + k + "'"));
+    });
+    check('six redrawn plates keep their keys and labels', () => {
+      const specs = {
+        hip: ['0 0 1122.5197 793.70079', ['pelvis', 'acetabulum', 'labrum', 'cartilage', 'head', 'physis', 'neck', 'trochanter', 'shaft', 'vessels', 'capsule', '*fracture', '*necrosis']],
+        kidney2: ['0 0 900 960', ['parenchyma', 'calyces', 'pelvis', 'ureter', 'vessels', 'adrenal', 'renalvessels']],
+        breast2: ['0 0 1122.5197 793.70073', ['lobules', 'fat', 'ribs', 'nipple', 'pectoralis']],
+        pancreas: ['0 0 1020.4726 529.13385', ['head', 'neck', 'body', 'tail', 'duct', 'acini', 'islets', 'vessels', '*tumour', '*pseudocyst', '*calcification']],
+        muscle: ['0 0 900 650', ['belly', 'tendon', 'epimysium', 'perimysium', 'endomysium', 'fascicle', 'fiber', 'junction', 'vessels', '*tear', '*atrophy', '*spasm']],
+        spleen: ['0 0 800 700', ['capsule', 'pulp', 'redpulp', 'whitepulp', 'hilum', 'artery', 'vein', 'trabeculae', '*rupture', '*enlargement', '*infarct']]
+      };
+      return Object.entries(specs).every(([k, [vb, keys]]) => DG[k] && DG[k].vb === vb
+        && Object.keys(DG[k].p).length === keys.length
+        && keys.every(p => DG[k].p[p] && (k === 'hip' || DGD[k + '.' + p]))
+        && /<text\s+class="[a-z0-9]+-label"/.test(dgSvg(k, [])));
+    });
+    check('skin cross-section is labelled and keeps its interactive parts', () => {
+      const keys = ['hypodermis', 'dermis', 'epidermis', 'basal', 'melanocytes', 'follicle', 'sebaceous', 'sweat', 'vessels', 'nerve', '*mel', '*plaque', '*abscess', '*blister', '*blister2', '*ulcer'];
+      const svg = dgSvg('skin', []);
+      return Object.keys(DG.skin.p).length === 16
+        && keys.every(k => DG.skin.p[k] && DGD['skin.' + k])
+        && DG.skin.vb === '0 0 760 580'
+        && /<text\s+class="skin-label"/.test(svg)
+        && keys.filter(k => k[0] !== '*').every(k => dgSvg('skin', [k]).includes("class='pt hl' data-k='" + k + "'"));
     });
     check('female pelvis is the single labelled plate and has live mappings', () => Object.keys(DG.pelvis2.p).length === 8
       && ['cervix', 'vagina', 'ovaryL', 'ovaryR', 'tubeL', 'tubeR', 'myometrium', 'endometrium'].every(k => DG.pelvis2.p[k])

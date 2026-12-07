@@ -8,7 +8,7 @@
   Object.assign(ART2,{spine:{
     t:"Spine, lateral view (front is to the right)",
     vb:"0 0 700 900",
-    cls:"tall",
+    cls:"real",
     bg:`<path d="M250 20C226 110 238 250 250 360C262 470 250 590 244 700C240 780 260 830 300 868L360 868C330 820 324 760 330 700C340 580 330 470 318 360C306 250 318 110 300 20Z" fill="#e8dcc4" opacity=".18" stroke="#cbb3a3" stroke-width="2"/>`,
     p:{
       cervical:["Cervical spine",verts(60,7,24,44,18,"#e8dcc4")],
@@ -24,13 +24,13 @@
       "*fracture":["Compressed vertebra",`<path d="M${(cx(170)-24).toFixed(1)} 166L${(cx(170)+24).toFixed(1)} 166L${(cx(170)+20).toFixed(1)} 180L${(cx(170)-20).toFixed(1)} 180Z" fill="#ef4444" fill-opacity=".75" stroke="#7f1d1d" stroke-width="2"/>`]
     },
     fg:`<style>[data-d="spine"] text.spine-label{font:600 15px system-ui,sans-serif!important;fill:#e8eef7!important;stroke:#0a1120!important;stroke-width:2.8px!important;paint-order:stroke!important;pointer-events:none!important}[data-d="spine"] polyline.spine-leader{fill:none!important;stroke:#9fb3c8!important;stroke-width:1.6px!important;pointer-events:none!important}</style>
-      <polyline class="spine-leader" points="150,90 296,120"/><text class="spine-label" x="30" y="80">Cervical spine</text>
-      <polyline class="spine-leader" points="150,340 304,340"/><text class="spine-label" x="30" y="330">Thoracic spine</text>
-      <polyline class="spine-leader" points="150,560 306,555"/><text class="spine-label" x="30" y="550">Lumbar spine</text>
-      <polyline class="spine-leader" points="170,706 300,680"/><text class="spine-label" x="30" y="700">Sacrum and coccyx</text>
-      <polyline class="spine-leader" points="430,260 320,300"/><text class="spine-label" x="440" y="250">Intervertebral discs</text>
-      <polyline class="spine-leader" points="430,130 280,180"/><text class="spine-label" x="440" y="120">Spinal cord</text>
-      <polyline class="spine-leader" points="430,700 290,700"/><text class="spine-label" x="440" y="690">Cauda equina</text>
-      <polyline class="spine-leader" points="430,430 360,410"/><text class="spine-label" x="440" y="420">Nerve roots</text>`
+      <polyline class="spine-leader" points="250,105 290,120"/><text class="spine-label" x="140" y="100">Cervical spine</text>
+      <polyline class="spine-leader" points="250,205 272,200"/><text class="spine-label" x="140" y="200">Spinal cord</text>
+      <polyline class="spine-leader" points="250,365 260,360"/><text class="spine-label" x="140" y="360">Thoracic spine</text>
+      <polyline class="spine-leader" points="250,565 266,560"/><text class="spine-label" x="140" y="560">Lumbar spine</text>
+      <polyline class="spine-leader" points="250,745 275,745"/><text class="spine-label" x="140" y="740">Cauda equina</text>
+      <polyline class="spine-leader" points="350,285 313,295"/><text class="spine-label" x="360" y="280">Intervertebral discs</text>
+      <polyline class="spine-leader" points="415,455 382,450"/><text class="spine-label" x="425" y="450">Nerve roots</text>
+      <polyline class="spine-leader" points="355,705 330,690"/><text class="spine-label" x="365" y="700">Sacrum and coccyx</text>`
   }});
 })();
