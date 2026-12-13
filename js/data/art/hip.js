@@ -36,25 +36,35 @@
   </sodipodi:namedview>
   <style
      id="style13">[data-d=&quot;hip&quot;] text.hip-label{font:600 14px system-ui,sans-serif!important;fill:#e8eef7!important;stroke:#0a1120!important;stroke-width:2.6px!important;paint-order:stroke!important;pointer-events:none!important}[data-d=&quot;hip&quot;] polyline.hip-leader{fill:none!important;stroke:#9fb3c8!important;stroke-width:1.4px!important;pointer-events:none!important}</style>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   `,
     p:{
-      "pelvis":["Pelvis",`
+      "pelvis":["Pelvis",`<g transform="matrix(3.0686996,0,0,3.0686996,159.83991,1.6204751)">
     <path
        d="m 60,4 h 178 v 66 c 0,20 -12,30 -28,28 L 166,92 C 150,70 112,70 98,92 L 82,98 C 66,98 60,86 60,70 Z"
        fill="#e8dcc4"
        stroke="#a89870"
        stroke-width="1.5"
        id="path2" />
-  `],
-      "acetabulum":["Acetabulum (socket)",`
+  </g>`],
+      "acetabulum":["Acetabulum (socket)",`<g transform="matrix(3.0686996,0,0,3.0686996,159.83991,1.6204751)">
     <path
        d="m 98,96 c -2,-40 70,-40 66,0"
        fill="none"
        stroke="#d4c4a0"
        stroke-width="12"
        id="path3" />
-  `],
-      "labrum":["Labrum",`
+  </g>`],
+      "labrum":["Labrum",`<g transform="matrix(3.0686996,0,0,3.0686996,159.83991,1.6204751)">
     <path
        d="m 92,98 14,-10 v 12 z"
        fill="#86efac"
@@ -67,16 +77,16 @@
        stroke="#15803d"
        stroke-width="1"
        id="path5" />
-  `],
-      "cartilage":["Articular cartilage",`
+  </g>`],
+      "cartilage":["Articular cartilage",`<g transform="matrix(3.0686996,0,0,3.0686996,159.83991,1.6204751)">
     <path
        d="m 104,100 c 0,-32 54,-32 54,0"
        fill="none"
        stroke="#93c5fd"
        stroke-width="4"
        id="path6" />
-  `],
-      "head":["Femoral head",`
+  </g>`],
+      "head":["Femoral head",`<g transform="matrix(3.0686996,0,0,3.0686996,159.83991,1.6204751)">
     <circle
        cx="131"
        cy="102"
@@ -91,48 +101,48 @@
        r="3"
        fill="#c4b48c"
        id="circle7" />
-  `],
-      "neck":["Femoral neck",`
+  </g>`],
+      "neck":["Femoral neck",`<g transform="matrix(3.0686996,0,0,3.0686996,159.83991,1.6204751)">
     <path
        d="m 112,126 36,-8 -40,54 -36,-12 z"
        fill="#e8dcc4"
        stroke="#a89870"
        stroke-width="1.5"
        id="path8" />
-  `],
-      "physis":["Growth plate (physis)",`
+  </g>`],
+      "physis":["Growth plate (physis)",`<g transform="matrix(3.0686996,0,0,3.0686996,159.83991,1.6204751)">
     <path
        d="m 112,126 36,-8"
        fill="none"
        stroke="#38bdf8"
        stroke-width="3"
        id="path7" />
-  `],
-      "trochanter":["Greater trochanter",`
+  </g>`],
+      "trochanter":["Greater trochanter",`<g transform="matrix(3.0686996,0,0,3.0686996,159.83991,1.6204751)">
     <path
        d="m 52,156 c 0,-18 26,-20 34,-6 l 2,22 -30,6 c -6,-8 -6,-14 -6,-22 z"
        fill="#e8dcc4"
        stroke="#a89870"
        stroke-width="1.5"
        id="path9" />
-  `],
-      "shaft":["Femoral shaft",`
+  </g>`],
+      "shaft":["Femoral shaft",`<g transform="matrix(3.0686996,0,0,3.0686996,159.83991,1.6204751)">
     <path
        d="m 60,176 28,-4 24,4 -12,64 H 66 Z"
        fill="#e8dcc4"
        stroke="#a89870"
        stroke-width="1.5"
        id="path10" />
-  `],
-      "vessels":["Blood supply to the femoral head",`
+  </g>`],
+      "vessels":["Blood supply to the femoral head",`<g transform="matrix(3.0686996,0,0,3.0686996,159.83991,1.6204751)">
     <path
        d="m 96,172 c 4,-22 16,-44 30,-50 m -22,46 c 8,-18 22,-34 34,-42"
        fill="none"
        stroke="#ef4444"
        stroke-width="2.5"
        id="path11" />
-  `],
-      "capsule":["Joint capsule",`
+  </g>`],
+      "capsule":["Joint capsule",`<g transform="matrix(3.0686996,0,0,3.0686996,159.83991,1.6204751)">
     <path
        d="m 84,98 c -4,32 -2,62 12,74 m 82,-74 c -2,32 -28,52 -58,72"
        fill="none"
@@ -140,9 +150,9 @@
        stroke-width="1.5"
        stroke-dasharray="4, 3"
        id="path12" />
-  `],
-      "*fracture":["Fracture",`<g transform="scale(3.507874,3.052695)"><g transform="scale(3.507874,3.052695)"><g transform="scale(1,1)"><path d="M92 148L104 152L98 160L112 166L106 172L88 164Z" fill="#ef4444" fill-opacity=".75" stroke="#7f1d1d" stroke-width="1.5"/></g></g></g>`],
-      "*necrosis":["Dead bone (avascular necrosis)",`<g transform="scale(3.507874,3.052695)"><g transform="scale(3.507874,3.052695)"><g transform="scale(1,1)"><path d="M118 84C132 76 150 86 152 100C146 112 128 112 116 104C112 96 112 90 118 84Z" fill="#ef4444" fill-opacity=".6" stroke="#7f1d1d" stroke-width="1.5"/></g></g></g>`]
+  </g>`],
+      "*fracture":["Fracture",`<path d="M0 0"/>`],
+      "*necrosis":["Dead bone (avascular necrosis)",`<path d="M0 0"/>`]
     },
     fg:`
   <polyline

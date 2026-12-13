@@ -113,9 +113,13 @@
   </sodipodi:namedview>
   <style
      id="style34">[data-d=&quot;breast2&quot;] text.breast2-label{font:600 15px system-ui,sans-serif!important;fill:#e8eef7!important;stroke:#0a1120!important;stroke-width:2.8px!important;paint-order:stroke!important;pointer-events:none!important}[data-d=&quot;breast2&quot;] polyline.breast2-leader{fill:none!important;stroke:#9fb3c8!important;stroke-width:1.6px!important;pointer-events:none!important}</style>
+  
+  
+  
+  
   `,
     p:{
-      "ribs":["Ribs",`
+      "ribs":["Ribs",`<g transform="matrix(1.7303381,0,0,1.6693036,95.403895,-185.19827)">
     <g
        transform="matrix(0.72,0,0,1,31.36,0)"
        id="g6">
@@ -174,8 +178,8 @@
          stroke-width="2"
          id="ellipse6" />
     </g>
-  `],
-      "pectoralis":["Pectoralis major",`
+  </g>`],
+      "pectoralis":["Pectoralis major",`<g transform="matrix(1.7303381,0,0,1.6693036,95.403895,-185.19827)">
     <g
        transform="matrix(0.72,0,0,1,31.36,0)"
        id="g8"
@@ -188,8 +192,8 @@
          id="path49"
          style="fill:#d35f5f" />
     </g>
-  `],
-      "fat":["Adipose tissue",`
+  </g>`],
+      "fat":["Adipose tissue",`<g transform="matrix(1.5452462,0,0,1.6697105,56.999673,-176.11153)">
     <g
        transform="matrix(0.72,0,0,1,31.36,0)"
        id="g19">
@@ -856,8 +860,8 @@
          inkscape:transform-center-x="26.781907"
          inkscape:transform-center-y="2.1327667" />
     </g>
-  `],
-      "lobules":["Lobules",`
+  </g>`],
+      "lobules":["Lobules",`<g transform="matrix(1.2157573,0,0,2.2344065,360.4313,-362.50274)">
     <g
        transform="matrix(0.71780451,-0.02651947,0.16532347,0.9969507,-143.69462,18.743685)"
        id="g31">
@@ -1105,8 +1109,8 @@
          transform="matrix(0.94687004,-0.32161643,0.90785488,0.41928454,0,0)"
          style="stroke:#c47f68;stroke-opacity:1" />
     </g>
-  `],
-      "nipple":["Nipple",`
+  </g>`],
+      "nipple":["Nipple",`<g transform="matrix(1.7303381,0,0,1.6693036,75.627758,-169.96638)">
     <g
        transform="matrix(0.72,0,0,1,31.36,0)"
        id="g59">
@@ -1135,7 +1139,7 @@
          ry="8.7006168"
          style="stroke-width:1.58544" />
     </g>
-  `]
+  </g>`]
     },
     fg:`
   <polyline

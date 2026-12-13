@@ -230,6 +230,29 @@
         return /View locally/.test(on) && /Download SVG/.test(on) && /aria-label="Download/.test(on);
       } finally { isEditor = original; }
     });
+    check('16+ diagrams are hidden from the diagram gallery and organ pages', () => {
+      const original = a16ok;
+      try {
+        a16ok = () => false;
+        if (/data-g="org\/(?:male|pelvis2)"/.test(dgListPage())) return false;
+        if (!/16\+ content/.test(dgOrganPage('male')) || !/16\+ content/.test(dgOrganPage('pelvis2'))) return false;
+        if (!/dg16\(k\)/.test(dgDownload.toString() + dgViewLocal.toString())) return false;
+        a16ok = () => true;
+        if (!/data-g="org\/male"/.test(dgListPage()) || !/data-g="org\/pelvis2"/.test(dgListPage())) return false;
+        if (!dgOrganPage('male').includes(DG.male.t) || !dgOrganPage('pelvis2').includes(DG.pelvis2.t)) return false;
+        return true;
+      } finally { a16ok = original; }
+    });
+    check('diagram cards link to an appropriate disease page', () => {
+      const original = a16ok;
+      try {
+        a16ok = () => true;
+        const id = Object.keys(DGM).find(x => DGM[x] && DGM[x][0] === 'male' && get(x) && gzv(get(x)));
+        if (!id) return false;
+        const card = dgListPage().match(/<figure[^>]*data-g="org\/male"[\s\S]*?<\/figure>/);
+        return !!card && card[0].includes(`go('d/${id}')`) && dgOrganPage('male').includes(`go('d/${id}')`);
+      } finally { a16ok = original; }
+    });
     check('diagram coverage is 1,910 of 2,494 live pages', () => {
       const live = D.filter(d => !d.stub && !d.del);
       return live.length === 2494 && live.filter(d => dgS(d).length > 0).length === 1910;

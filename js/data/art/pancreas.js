@@ -128,9 +128,16 @@
      stroke-width="1.73986"
      opacity="0.55"
      id="path9" />
+  
+  
+  
+  
+  
+  
+  
   `,
     p:{
-      "head":["Head of pancreas",`
+      "head":["Head of pancreas",`<g transform="matrix(1.0874126,0,0,1.0874126,-41.525883,-62.923725)">
     <path
        d="m 300,296 c -4,-26 -30,-40 -57,-34 -31,7 -47,38 -46,73 1,37 19,67 50,74 30,7 55,-13 67,-38 9,-19 7,-53 -14,-75 z"
        fill="url(#pancreas-39-pancreas-gland)"
@@ -145,8 +152,8 @@
        stroke-width="2"
        id="path11"
        style="fill:url(#linearGradient293)" />
-  `],
-      "neck":["Neck of pancreas",`
+  </g>`],
+      "neck":["Neck of pancreas",`<g transform="matrix(1.0874126,0,0,1.0874126,-41.525883,-62.923725)">
     <path
        d="m 301,292 c 21,-10 51,-12 87,-4 l 4,60 c -36,6 -64,2 -80,13 -6,-21 -7,-49 -11,-69 z"
        fill="url(#pancreas-39-pancreas-gland)"
@@ -154,8 +161,8 @@
        stroke-width="2"
        id="path12"
        style="fill:url(#linearGradient294)" />
-  `],
-      "body":["Body of pancreas",`
+  </g>`],
+      "body":["Body of pancreas",`<g transform="matrix(1.0874126,0,0,1.0874126,-41.525883,-62.923725)">
     <path
        d="m 386,287 c 56,-24 116,-37 176,-44 42,-5 82,-17 108,-33 l 12,72 c -36,18 -76,30 -120,38 -60,10 -120,22 -170,30 z"
        fill="url(#pancreas-39-pancreas-gland)"
@@ -163,8 +170,8 @@
        stroke-width="2"
        id="path13"
        style="fill:url(#linearGradient295)" />
-  `],
-      "tail":["Tail of pancreas",`
+  </g>`],
+      "tail":["Tail of pancreas",`<g transform="matrix(1.0874126,0,0,1.0874126,-41.525883,-62.923725)">
     <path
        d="m 670,210 c 32,-14 66,-34 96,-54 14,-9 27,-1 24,16 -4,21 -28,46 -52,65 -24,19 -48,33 -56,45 z"
        fill="url(#pancreas-39-pancreas-gland)"
@@ -172,8 +179,8 @@
        stroke-width="2"
        id="path14"
        style="fill:url(#linearGradient296)" />
-  `],
-      "duct":["Main pancreatic duct",`
+  </g>`],
+      "duct":["Main pancreatic duct",`<g transform="matrix(1.0874126,0,0,1.0874126,-41.525883,-62.923725)">
     <path
        d="m 772,172 c -37,31 -77,66 -128,89 -58,26 -132,40 -202,48 -42,5 -70,7 -94,13 -34,9 -66,24 -92,36 -18,9 -32,15 -42,20"
        fill="none"
@@ -195,8 +202,8 @@
        stroke-width="2.4"
        stroke-linecap="round"
        id="path17" />
-  `],
-      "acini":["Acinar tissue",`
+  </g>`],
+      "acini":["Acinar tissue",`<g transform="matrix(1.0874126,0,0,1.0874126,-41.525883,-62.923725)">
     <g
        clip-path="url(#pancreas-39-pancreas-clip)"
        id="g250">
@@ -2679,8 +2686,8 @@
          stroke-width="0.7"
          id="ellipse250" />
     </g>
-  `],
-      "islets":["Islets of Langerhans",`
+  </g>`],
+      "islets":["Islets of Langerhans",`<g transform="matrix(1.0874126,0,0,1.0874126,-41.525883,-62.923725)">
     <g
        clip-path="url(#pancreas-39-pancreas-clip)"
        id="g277">
@@ -2955,8 +2962,8 @@
          stroke-width="1"
          id="circle277" />
     </g>
-  `],
-      "vessels":["Pancreatic vessels",`
+  </g>`],
+      "vessels":["Pancreatic vessels",`<g transform="matrix(1.0874126,0,0,1.0874126,-41.525883,-62.923725)">
     <path
        d="m 172,162 c 66,-12 120,20 184,14 65,-6 114,24 179,18 65,-6 120,-32 189,-44 28,-5 52,7 66,26"
        fill="none"
@@ -3001,10 +3008,10 @@
        stroke-width="3.5"
        opacity="0.85"
        id="path283" />
-  `],
-      "*tumour":["Pancreatic tumour",`<g transform="scale(1.133858,0.853442)"><g transform="scale(1.133858,0.853442)"><g transform="scale(1,1)"><g transform="scale(1,1)"><g transform="scale(1,1)"><g transform="scale(1,1)"><path d="M232 318C252 308 278 316 290 336C300 354 292 378 272 386C250 394 226 384 220 364C214 344 218 326 232 318Z" fill="#dc2626" fill-opacity=".85" stroke="#7f1d1d" stroke-width="2.6"/><path d="M240 330C254 324 270 330 276 342C282 354 274 368 260 372C246 376 234 368 232 356C230 344 233 336 240 330Z" fill="#991b1b" fill-opacity=".6" stroke="#450a0a" stroke-width="1.4"/></g></g></g></g></g></g>`],
-      "*pseudocyst":["Pseudocyst",`<g transform="scale(1.133858,0.853442)"><g transform="scale(1.133858,0.853442)"><g transform="scale(1,1)"><g transform="scale(1,1)"><g transform="scale(1,1)"><g transform="scale(1,1)"><ellipse cx="640" cy="258" rx="46" ry="34" fill="#7c3aed" fill-opacity=".45" stroke="#4c1d95" stroke-width="2.6"/><ellipse cx="628" cy="246" rx="20" ry="12" fill="#ddd6fe" fill-opacity=".5" transform="rotate(-18 628 246)"/></g></g></g></g></g></g>`],
-      "*calcification":["Calcification",`<g transform="scale(1.133858,0.853442)"><g transform="scale(1.133858,0.853442)"><g transform="scale(1,1)"><g transform="scale(1,1)"><g transform="scale(1,1)"><g transform="scale(1,1)"><circle cx="430" cy="310" r="3.6" fill="#faf5ff" fill-opacity=".95" stroke="#6d28d9" stroke-width="1.6"/><circle cx="447" cy="308" r="4.2" fill="#faf5ff" fill-opacity=".95" stroke="#6d28d9" stroke-width="1.6"/><circle cx="464" cy="306" r="4.8" fill="#faf5ff" fill-opacity=".95" stroke="#6d28d9" stroke-width="1.6"/><circle cx="481" cy="303" r="3.6" fill="#faf5ff" fill-opacity=".95" stroke="#6d28d9" stroke-width="1.6"/><circle cx="498" cy="301" r="4.2" fill="#faf5ff" fill-opacity=".95" stroke="#6d28d9" stroke-width="1.6"/><circle cx="515" cy="299" r="4.8" fill="#faf5ff" fill-opacity=".95" stroke="#6d28d9" stroke-width="1.6"/><circle cx="532" cy="296" r="3.6" fill="#faf5ff" fill-opacity=".95" stroke="#6d28d9" stroke-width="1.6"/><circle cx="549" cy="293" r="4.2" fill="#faf5ff" fill-opacity=".95" stroke="#6d28d9" stroke-width="1.6"/><circle cx="566" cy="291" r="4.8" fill="#faf5ff" fill-opacity=".95" stroke="#6d28d9" stroke-width="1.6"/><circle cx="583" cy="287" r="3.6" fill="#faf5ff" fill-opacity=".95" stroke="#6d28d9" stroke-width="1.6"/></g></g></g></g></g></g>`]
+  </g>`],
+      "*tumour":["Pancreatic tumour",`<path d="M0 0"/>`],
+      "*pseudocyst":["Pseudocyst",`<path d="M0 0"/>`],
+      "*calcification":["Calcification",`<path d="M0 0"/>`]
     },
     fg:`
   <style

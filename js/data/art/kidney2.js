@@ -24,6 +24,212 @@
      inkscape:window-y="-11"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg57" />
+  
+  
+  <g
+     id="g71">
+    <path
+       d="m 476.11584,182.01226 c 108.1886,-4.62494 193.83791,73.99902 211.86935,194.24742 18.03143,120.24839 -36.06286,235.87186 -135.23575,291.37113 -90.15717,49.02435 -193.83791,0 -211.86934,-92.49877 -7.21258,-46.24938 22.53929,-73.99902 67.61787,-92.49878 -40.57073,-23.12469 -58.60216,-64.74913 -47.78329,-124.87334 13.52357,-97.12371 47.78329,-171.12273 115.40116,-175.74766 z"
+       fill="#d99a80"
+       stroke="#8f5a48"
+       stroke-width="2.73961"
+       id="path1" />
+    <path
+       d="M470 205C575 200 650 270 667 375C684 480 635 595 545 645C465 688 385 650 370 575C362 535 392 505 430 485C390 458 375 415 388 355C402 265 425 210 470 205Z"
+       fill="#b96d57"
+       stroke="#8f5a48"
+       stroke-width="2"
+       id="path2" />
+    <path
+       d="m 441.36864,235.1587 c 3.46029,-30.95938 104.56556,-32.61481 92.34161,6.41195 C 518.48266,290.18697 491.00277,353.23654 470,366.5587 c -32.18263,-16.41822 -36.8062,-64.09971 -28.63136,-131.4 z"
+       fill="#c98a72"
+       stroke="#a96853"
+       stroke-width="1.6"
+       id="path3"
+       sodipodi:nodetypes="cscc" />
+    <path
+       d="m 554.91121,286.94863 c 36.70989,-53.19498 78.76102,24.97699 86.43333,45.20929 C 618.0098,369.62757 526.54277,402.42203 500,400 495.63261,346.50218 553.53271,290.5752 554.91121,286.94863 Z"
+       fill="#c98a72"
+       stroke="#a96853"
+       stroke-width="1.6"
+       id="path4"
+       sodipodi:nodetypes="cccc" />
+    <path
+       d="m 646.59919,365.20243 c 12.58801,4.04896 23.66458,10.60799 9.5587,58.98785 C 638.41055,458.11573 564.80893,457.86601 515,450 549.66541,405.1894 635.9012,366.97354 646.59919,365.20243 Z"
+       fill="#c98a72"
+       stroke="#a96853"
+       stroke-width="1.6"
+       id="path5"
+       sodipodi:nodetypes="cccc" />
+    <path
+       d="m 405,470 c 40,-25 65,-55 95,-70 m -92.80997,64.71817 c 21.42189,6.02236 40.18683,9.60228 110,-20 M 405,470 c 50,20 80,30 100,25 m -105,33 c 45,-3 80,-8 105,-33 m -105,33 c 40,22 65,37 80,17"
+       fill="none"
+       stroke="#c0392b"
+       stroke-width="6"
+       stroke-linecap="round"
+       id="path25"
+       sodipodi:nodetypes="cccccccccc" />
+    <path
+       d="m 637.47978,475.8776 c 27.43249,25.4733 0.0194,66.27046 -31.49754,76.0306 C 578.7862,549.6158 523.31408,508.06684 505,495 c 0.0982,-8.03669 58.34988,-30.45528 132.47978,-19.1224 z"
+       fill="#c98a72"
+       stroke="#a96853"
+       stroke-width="1.6"
+       id="path6"
+       sodipodi:nodetypes="cccc" />
+    <path
+       d="m 405,480 c 25.14368,-9.6104 26.76511,-29.14109 75.47878,-56.53843 21.91926,-12.32774 27.60527,-15.65347 29.05428,-23.66293 M 405,480 c 47.96295,7.05256 92.19017,-5.67369 119.27541,-28.01134 M 404.44447,527.63279 C 449.44447,527.63279 480,530 505,505 M 401.09501,536.07083 C 418.70606,570.55235 464.70577,575.15557 480,555"
+       fill="none"
+       stroke="#2f6fb0"
+       stroke-width="7"
+       stroke-linecap="round"
+       id="path26"
+       sodipodi:nodetypes="csccccccc" />
+    <path
+       d="m 498.2127,400.08387 c -19.42155,20.72976 -48.76932,22.90286 -69.21912,54.83075 m 87.34303,-5.51871 c -45.95965,29.2361 -61.8111,25.47049 -75.82131,24.5489"
+       fill="none"
+       stroke="#e8c39c"
+       stroke-width="12"
+       stroke-linecap="round"
+       id="path65"
+       sodipodi:nodetypes="cccc" />
+    <path
+       d="M 113.5,417.75 C 196.10131,408.82681 310.06312,421.77174 405,470"
+       fill="none"
+       stroke="#c0392b"
+       stroke-width="13"
+       stroke-linecap="round"
+       id="path23"
+       style="stroke-width:25;stroke-dasharray:none"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 106.5,-67 c 14.10131,96.57681 -12.93688,889.77174 -5,1008.5"
+       fill="none"
+       stroke="#c0392b"
+       stroke-width="13"
+       stroke-linecap="round"
+       id="path73"
+       style="stroke-width:55;stroke-dasharray:none"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 565,615 c -11.42445,29.01019 -59.62273,32.80597 -67.18623,24.33198 C 485.75981,633.40475 474.84246,571.23111 477.3583,541.53846 498.93579,537.09778 565.26991,592.21323 565,615 Z"
+       fill="#c98a72"
+       stroke="#a96853"
+       stroke-width="1.6"
+       id="path7"
+       sodipodi:nodetypes="cccc" />
+    <path
+       d="m 35.71255,478.86437 c 169.96832,-23.61802 281.5858,19.46636 376.65466,55.06159"
+       fill="none"
+       stroke="#2f6fb0"
+       stroke-width="15"
+       stroke-linecap="round"
+       id="path24"
+       sodipodi:nodetypes="cc"
+       style="stroke-width:25;stroke-dasharray:none" />
+    <path
+       d="m 465.9413,637.18623 c -12.95175,34.84379 -55.11471,7.77375 -50.92106,-7.57085 C 431.54092,605.7143 436.54024,586.36019 455,570 c 15.58332,8.56275 14.67045,27.15933 10.9413,67.18623 z"
+       fill="#c98a72"
+       stroke="#a96853"
+       stroke-width="1.6"
+       id="path8"
+       sodipodi:nodetypes="cccc" />
+    <path
+       d="M 414.69028,309.74696 C 390.11378,316.21169 391.1297,358.22815 392,365 c 5.00842,7.39042 23.78008,22.61951 50.62146,19.88866 -7.94459,-30.44044 -12.65594,-77.95376 -27.93118,-75.1417 z"
+       fill="#c98a72"
+       stroke="#a96853"
+       stroke-width="1.6"
+       id="path9"
+       sodipodi:nodetypes="cccc" />
+    <path
+       d="m 424.21053,444.7166 c -20.81071,19.41174 -54.02674,3.84544 -11.30365,104.16599 L 452,568 c 2.70572,-4.46444 4.88116,8.01674 7.19596,3.55628 14.79564,-28.51017 20.76297,-73.89521 1.73926,-102.43077 -12.36916,-3.1825 -11.76058,-23.83226 -36.72469,-24.40891 z"
+       fill="#f2d8ae"
+       stroke="#a9794f"
+       stroke-width="2"
+       id="path10"
+       style="fill:#e8c39c;fill-opacity:1;stroke-width:0;stroke-dasharray:none"
+       sodipodi:nodetypes="cccscc" />
+    <path
+       d="m 502.71326,380.21606 c -9.481,16.45432 -4.5851,24.92993 14.97087,17.12948"
+       fill="none"
+       stroke="#e8c39c"
+       stroke-width="7"
+       stroke-linecap="round"
+       id="path12"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 530.26369,431.54511 c -29.00291,23.51411 -1.12239,22.17341 5.69829,19.17884"
+       fill="none"
+       stroke="#e8c39c"
+       stroke-width="7"
+       stroke-linecap="round"
+       id="path13"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 530.12086,486.04211 c -42.4976,5.1304 -19.3573,12.56415 1.28365,24.98867"
+       fill="none"
+       stroke="#e8c39c"
+       stroke-width="7"
+       stroke-linecap="round"
+       id="path14"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 494.00099,547.32428 c -30.5924,-18.39021 -15.83347,-4.78714 -16.89208,13.41675"
+       fill="none"
+       stroke="#e8c39c"
+       stroke-width="7"
+       stroke-linecap="round"
+       id="path15"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 459.06482,579.52627 c -0.92418,-12.29241 -8.04436,-14.34211 -15.8433,2.0306"
+       fill="none"
+       stroke="#e8c39c"
+       stroke-width="7"
+       stroke-linecap="round"
+       id="path16"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 425.4976,384.05872 c 10.11624,2.01594 18.20893,7.25278 14.62218,-10.52429"
+       fill="none"
+       stroke="#e8c39c"
+       stroke-width="7"
+       stroke-linecap="round"
+       id="path17"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="M 469.4847,368.77937 C 472.56208,408.59769 425,430 425,462 m 80,33 c -20,25 -40,45 -65,65"
+       fill="none"
+       stroke="#e8c39c"
+       stroke-width="12"
+       stroke-linecap="round"
+       id="path18"
+       sodipodi:nodetypes="cccc" />
+    <path
+       d="m 400.57396,83.085231 c 24.1948,-28.723446 126.55274,51.730259 137.28744,56.417009 18.38655,13.90809 49.29186,63.38341 37.19108,67.94596 -7.71581,2.90921 -104.46136,-27.11372 -120.85504,-14.97025 -50,20 -21.98381,38.32388 -71.98381,55.32388 -26.91955,7.89833 0.35828,-138.16735 18.36033,-164.716599 z"
+       fill="#d8ad5c"
+       stroke="#9b7534"
+       stroke-width="2.5"
+       id="path21"
+       sodipodi:nodetypes="ccsccc" />
+    <path
+       d="M 395.4766,214.94598 C 382.21321,203.78477 423.79337,156.7193 520.67903,176.74355"
+       fill="none"
+       stroke="#f0d38b"
+       stroke-width="4"
+       opacity="0.8"
+       id="path22"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="M 23.5,-54 C 37.60131,42.57681 10.56312,835.77174 18.5,954.5"
+       fill="none"
+       stroke="#c0392b"
+       stroke-width="13"
+       stroke-linecap="round"
+       id="path74"
+       style="stroke-width:55;stroke-dasharray:none;stroke:#2f6fb0;stroke-opacity:1"
+       sodipodi:nodetypes="cc" />
+  </g>
+  
   `,
     p:{
       "ureter":["Ureter",`
@@ -84,10 +290,10 @@
        sodipodi:nodetypes="cccc"
        style="stroke-width:10;stroke-dasharray:none" />
   `],
-      "adrenal":["Adrenal gland",`<g transform="scale(1.000000,1.066667)"><g transform="scale(1,1)"><path d="M330 160C345 108 425 82 505 100C548 110 552 145 525 165C475 185 405 178 355 195C328 202 315 182 330 160Z" fill="#d8ad5c" stroke="#9b7534" stroke-width="3"/></g></g>`],
-      "parenchyma":["Renal cortex and medulla",`<g transform="scale(1.000000,1.066667)"><g transform="scale(1.000000,1.066667)"><g transform="scale(1,1)"><path d="M470 160C590 155 685 240 705 370C725 500 665 625 555 685C455 738 340 685 320 585C312 535 345 505 395 485C350 460 330 415 342 350C357 245 395 165 470 160Z" fill="#c2705a" fill-opacity=".5" stroke="#8f5a48" stroke-width="3"/><path d="M470 205C575 200 650 270 667 375C684 480 635 595 545 645C465 688 385 650 370 575C362 535 392 505 430 485C390 458 375 415 388 355C402 265 425 210 470 205Z" fill="#b44a3c" fill-opacity=".55" stroke="#8f5a48" stroke-width="2"/><path d="M470 208L560 245L470 360Z" fill="#c98a72" stroke="#a96853" stroke-width="1.6"/><path d="M600 255L655 310L500 400Z" fill="#c98a72" stroke="#a96853" stroke-width="1.6"/><path d="M665 355L668 420L515 450Z" fill="#c98a72" stroke="#a96853" stroke-width="1.6"/><path d="M655 480L615 555L505 495Z" fill="#c98a72" stroke="#a96853" stroke-width="1.6"/><path d="M565 615L500 655L480 545Z" fill="#c98a72" stroke="#a96853" stroke-width="1.6"/><path d="M450 680L405 640L455 570Z" fill="#c98a72" stroke="#a96853" stroke-width="1.6"/><path d="M388 300L392 365L450 395Z" fill="#c98a72" stroke="#a96853" stroke-width="1.6"/></g></g></g>`],
-      "pelvis":["Renal pelvis",`<g transform="scale(1.000000,1.066667)"><g transform="scale(1.000000,1.066667)"><g transform="scale(1,1)"><path d="M410 450C392 478 392 525 414 562L452 568C472 535 470 485 448 452Z" fill="#f2d8ae" stroke="#a9794f" stroke-width="2.5"/></g></g></g>`],
-      "vessels":["Renal artery and vein",`<g transform="scale(1.000000,1.066667)"><g transform="scale(1.000000,1.066667)"><g transform="scale(1,1)"><path d="M150 420C230 420 310 440 405 470" fill="none" stroke="#c0392b" stroke-width="16" stroke-linecap="round"/><path d="M150 495C235 500 315 515 400 528" fill="none" stroke="#2f6fb0" stroke-width="18" stroke-linecap="round"/></g></g></g>`]
+      "adrenal":["Adrenal gland",`<path d="M0 0"/>`],
+      "parenchyma":["Renal cortex and medulla",`<path d="M0 0"/>`],
+      "pelvis":["Renal pelvis",`<path d="M0 0"/>`],
+      "vessels":["Renal artery and vein",`<path d="M0 0"/>`]
     },
     fg:`
   <style
